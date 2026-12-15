@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 114" width="1000" height="114">
+<defs>
+<radialGradient id="bg" cx="78%" cy="46%" r="69%"><stop stop-color="#282056"/><stop offset="1" stop-color="#090e20"/></radialGradient>
+<linearGradient id="lid" x2="1" y2="1"><stop stop-color="#8057ec"/><stop offset="1" stop-color="#172346"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a99aff" opacity=".09"/></pattern>
+<style>@media(prefers-reduced-motion:no-preference){.flow{animation:travel 4s linear infinite}.light{animation:pulse 2s ease-in-out infinite alternate}}@keyframes travel{to{stroke-dashoffset:-240}}@keyframes pulse{to{opacity:.35}}</style><style>
+@media (prefers-reduced-motion:no-preference){
+.float{animation:bob 1.8s ease-in-out infinite alternate}
+.scan{animation:scan 3s linear infinite}
+.spin{animation:turn 12s linear infinite}
+.fly{animation:fly 10s ease-in-out infinite alternate}
+}
+@keyframes bob{to{transform:translateY(-6px)}}
+@keyframes scan{0%{transform:scale(.25);opacity:1}100%{transform:scale(1.4);opacity:0}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes fly{from{transform:translateX(-410px)}to{transform:translateX(410px)}}
+</style></defs>
+<rect width="100%" height="100%" rx="20" fill="url(#bg)"/><rect width="100%" height="100%" rx="20" fill="url(#grid)"/><path d="M0 60H1000" stroke="#bb9cff" opacity=".32" fill="none"/><path class="flow" d="M0 60H1000" stroke="#bb9cff" stroke-width="3" stroke-dasharray="12 108" fill="none"/><path d="M30 25v10m-5-5h10" stroke="#60edff" opacity=".6"/><path d="M115 25v10m-5-5h10" stroke="#60edff" opacity=".6"/><path d="M200 25v10m-5-5h10" stroke="#60edff" opacity=".6"/><path d="M285 25v10m-5-5h10" stroke="#60edff" opacity=".6"/><path d="M370 25v10m-5-5h10" stroke="#60edff" opacity=".6"/><path d="M455 25v10m-5-5h10" stroke="#60edff" opacity=".6"/><path d="M540 25v10m-5-5h10" stroke="#60edff" opacity=".6"/><path d="M625 25v10m-5-5h10" stroke="#60edff" opacity=".6"/><path d="M710 25v10m-5-5h10" stroke="#60edff" opacity=".6"/><path d="M795 25v10m-5-5h10" stroke="#60edff" opacity=".6"/><path d="M880 25v10m-5-5h10" stroke="#60edff" opacity=".6"/><path d="M965 25v10m-5-5h10" stroke="#60edff" opacity=".6"/><g transform="translate(500 62)"><g class="fly"><g class="float">
+<path d="M0-22V-35" stroke="#bb9cff" stroke-width="4"/><circle cy="-35" r="5" fill="#65ffca" class="light"/>
+<rect x="-44" y="-10" height="22" width="88" rx="8" fill="#966af9"/>
+<rect x="-35" y="-24" height="50" width="70" rx="16" fill="#e1daff"/>
+<rect x="-29" y="-16" height="32" width="58" rx="12" fill="#101632"/>
+<path d="M-13-5v9M13-5v9" stroke="#60edff" stroke-width="6" stroke-linecap="round"/>
+<path d="M-5 5Q0 10 5 5" stroke="#65ffca" stroke-width="2" fill="none"/>
+<path class="light" d="M-16 31H16M-8 37H8" stroke="#60edff" stroke-width="3"/></g></g></g></svg>
