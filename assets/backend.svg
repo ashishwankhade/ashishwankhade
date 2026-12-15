@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><style>
+@media (prefers-reduced-motion:no-preference){
+.float{animation:bob 1.8s ease-in-out infinite alternate}
+.scan{animation:scan 3s linear infinite}
+.spin{animation:turn 12s linear infinite}
+.fly{animation:fly 10s ease-in-out infinite alternate}
+}
+@keyframes bob{to{transform:translateY(-6px)}}
+@keyframes scan{0%{transform:scale(.25);opacity:1}100%{transform:scale(1.4);opacity:0}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes fly{from{transform:translateX(-410px)}to{transform:translateX(410px)}}
+</style></defs><rect width="64" height="64" rx="16" fill="#111731"/><g stroke="#60edff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(32 32)"><circle class="spin" r="29" stroke-dasharray="10 81" opacity=".65"/></g><path class="float" d="M10 14H54V29H10Z M10 36H54V51H10Z M18 21H21 M18 43H21"/></g></svg>

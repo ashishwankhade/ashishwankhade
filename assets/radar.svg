@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 228" width="1000" height="228">
+<defs>
+<radialGradient id="bg" cx="78%" cy="46%" r="69%"><stop stop-color="#282056"/><stop offset="1" stop-color="#090e20"/></radialGradient>
+<linearGradient id="lid" x2="1" y2="1"><stop stop-color="#8057ec"/><stop offset="1" stop-color="#172346"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a99aff" opacity=".09"/></pattern>
+<style>@media(prefers-reduced-motion:no-preference){.flow{animation:travel 4s linear infinite}.light{animation:pulse 2s ease-in-out infinite alternate}}@keyframes travel{to{stroke-dashoffset:-240}}@keyframes pulse{to{opacity:.35}}</style><style>
+@media (prefers-reduced-motion:no-preference){
+.float{animation:bob 1.8s ease-in-out infinite alternate}
+.scan{animation:scan 3s linear infinite}
+.spin{animation:turn 12s linear infinite}
+.fly{animation:fly 10s ease-in-out infinite alternate}
+}
+@keyframes bob{to{transform:translateY(-6px)}}
+@keyframes scan{0%{transform:scale(.25);opacity:1}100%{transform:scale(1.4);opacity:0}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes fly{from{transform:translateX(-410px)}to{transform:translateX(410px)}}
+</style></defs>
+<rect width="100%" height="100%" rx="20" fill="url(#bg)"/><rect width="100%" height="100%" rx="20" fill="url(#grid)"/><text x="26" y="35" font-family="DejaVu Sans Mono, monospace" font-weight="normal" font-size="16" fill="#bb9cff">LOKARYA   /   DUPLICATE DETECTION</text><g transform="translate(240 120)"><circle r="81" fill="#60edff" fill-opacity=".07" stroke="#60edff" stroke-dasharray="4 6"/><circle class="scan" r="75" stroke="#60edff" fill="none"/></g><g transform="translate(240 120)"><ellipse rx="12" ry="4" fill="#60edff" opacity=".35"/><g class="float"><path fill="#60edff" d="M0-3Q-16-20-16-30a16 16 0 1 1 32 0Q16-20 0-3"/><circle cy="-30" r="6" fill="#101632"/></g></g><g transform="translate(293 147)"><ellipse rx="12" ry="4" fill="#ff87ca" opacity=".35"/><g class="float"><path fill="#ff87ca" d="M0-3Q-16-20-16-30a16 16 0 1 1 32 0Q16-20 0-3"/><circle cy="-30" r="6" fill="#101632"/></g></g><g transform="translate(75 164)"><ellipse rx="12" ry="4" fill="#bb9cff" opacity=".35"/><g class="float"><path fill="#bb9cff" d="M0-3Q-16-20-16-30a16 16 0 1 1 32 0Q16-20 0-3"/><circle cy="-30" r="6" fill="#101632"/></g></g><g transform="translate(408 90)"><ellipse rx="12" ry="4" fill="#bb9cff" opacity=".35"/><g class="float"><path fill="#bb9cff" d="M0-3Q-16-20-16-30a16 16 0 1 1 32 0Q16-20 0-3"/><circle cy="-30" r="6" fill="#101632"/></g></g><path d="M333 143H424L466 101H500" stroke="#ff87ca" opacity=".32" fill="none"/><path class="flow" d="M333 143H424L466 101H500" stroke="#ff87ca" stroke-width="3" stroke-dasharray="12 108" fill="none"/><text x="525" y="91" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="33" fill="white">Same pothole?</text><text x="526" y="130" font-family="DejaVu Sans Mono, monospace" font-weight="normal" font-size="21" fill="#60edff">Check reports within 50 m</text><text x="526" y="164" font-family="DejaVu Sans Mono, monospace" font-weight="normal" font-size="21" fill="#bb9cff">using Haversine distance.</text></svg>
